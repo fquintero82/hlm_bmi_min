@@ -1,0 +1,14 @@
+this is an implementation of a hydrologic model.
+the implementation  uses the basic model interface.
+all the equations of the model are expected in model400.py
+hlm.py is expected to contain a general interface for the model to hold parameters, forcings and states.
+the initialization methods in hlm.py need to be revised. the model used to deal with a network of rivers and
+catchments, but now it only resolves the equations for a single catchment, therefore things as nx.Digraph, and obtaining
+childs and parents wont be necesary. network topology is not necesary. 
+in  hlm_template.ini it is the information necesary to initialize the model.
+
+there are repositories of model implementations that can be used as a guide. 
+https://raw.githubusercontent.com/NOAA-OWP/cfe/refs/heads/master/src/bmi_cfe.c
+
+the file main-test1.py it is expected to contain a test of the model.
+each forcing is expected to be an array with a time series of values for the catchment

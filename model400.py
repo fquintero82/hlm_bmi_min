@@ -141,28 +141,7 @@ def _compute_derivatives(
 @dataclass
 class Globals:
 
-    """ v_0: float | None = field(
-        metadata={
-            "description": "reference velocity",
-            "units": "m s-1",
-        },
-        default=None,
-    )
-
-    lambda_1: float | None = field(
-        metadata={
-            "description": "discharge exponent",
-            "units": "1",
-        },
-        default=None,
-    )
-    lambda_2: float | None = field(
-        metadata={
-            "description": "drainage area exponent",
-            "units": "1",
-        },
-        default=None,
-    ) """
+   
     Hu: float | None = field(
         metadata={
             "description": "max available storage in static tank",
